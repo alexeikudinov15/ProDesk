@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.prodesk.projects.ProjectController">
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="400.0" prefWidth="109.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+         <children>
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#showProfileView" text="Профиль" />
+            <Button layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Проекты" />
+         </children></VBox>
+   </left>
+   <center>
+      <AnchorPane BorderPane.alignment="CENTER">
+         <children>
+            <ScrollPane fitToHeight="true" fitToWidth="true" layoutX="21.0" layoutY="89.0" prefHeight="276.0" prefWidth="448.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="124.0">
+               <content>
+                  <FlowPane fx:id="projectsGrid" hgap="10.0" prefHeight="200.0" prefWidth="200.0" vgap="10.0" />
+               </content></ScrollPane>
+            <Button fx:id="createProjectButton" layoutX="425.0" layoutY="14.0" mnemonicParsing="false" onAction="#createProject" text="Создать проект" AnchorPane.rightAnchor="5.399999999999977" AnchorPane.topAnchor="14.0" />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>

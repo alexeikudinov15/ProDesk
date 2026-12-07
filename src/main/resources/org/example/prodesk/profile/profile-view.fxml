@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.prodesk.profile.ProfileController">
+   <left>
+      <VBox prefHeight="200.0" prefWidth="100.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+         <children>
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Профиль" />
+            <Button layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Проекты" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <StackPane prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="TOP_CENTER" mouseTransparent="true" prefHeight="200.0" prefWidth="100.0" spacing="20.0">
+               <children>
+                  <HBox mouseTransparent="true" prefWidth="200.0" spacing="20.0">
+                     <children>
+                        <Label fx:id="nameLabel" text="Ваше имя: ">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <Button mnemonicParsing="false" onAction="#changeName" text="Изменить" />
+                        <TextField fx:id="newNameField" visible="false" />
+                     </children>
+                  </HBox>
+                  <HBox mouseTransparent="true" prefWidth="200.0" spacing="20.0">
+                     <children>
+                        <Label fx:id="emailLabel" text="Ваша эл. почта: ">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <Button mnemonicParsing="false" onAction="#changeEmail" text="Изменить" />
+                        <TextField fx:id="newEmailField" visible="false" />
+                     </children>
+                  </HBox>
+                  <Label fx:id="dataRegLabel" maxWidth="1.7976931348623157E308" text="Дата регистрации:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="infoLabel" />
+               </children>
+               <padding>
+                  <Insets left="15.0" right="15.0" top="50.0" />
+               </padding>
+            </VBox>
+            <HBox alignment="BOTTOM_RIGHT" prefHeight="83.0" prefWidth="500.0" spacing="10.0" StackPane.alignment="BOTTOM_RIGHT">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#changePassword" text="Сменить пароль" />
+                  <Button mnemonicParsing="false" onAction="#logout" text="Выйти из сессии" />
+               </children>
+               <StackPane.margin>
+                  <Insets bottom="10.0" right="10.0" />
+               </StackPane.margin>
+            </HBox>
+         </children>
+      </StackPane>
+   </center>
+</BorderPane>

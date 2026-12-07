@@ -1,0 +1,37 @@
+.root {
+    /*-fx-background-color: #121212;*/
+    -fx-primary-color: #5E81AC;
+    -fx-accent-color: #88C0D0;
+    -fx-text-main: #ECEFF4;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 14px;
+}
+
+.card {
+    -fx-background-color: #1E1E2E;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-border-color: #2F343F;
+    -fx-border-width: 1px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 4);
+    -fx-cursor: hand;
+}
+
+.card:hover {
+    -fx-border-color: -fx-accent-color;
+    -fx-background-color: #242436;
+    -fx-effect: dropshadow(three-pass-box, rgba(136,192,208,0.2), 12, 0, 0, 4);
+}
+
+.card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-main;
+}
+
+.card-desc {
+    -fx-font-size: 13px;
+    -fx-text-fill: #8E929E;
+    -fx-line-spacing: 3px;
+}
